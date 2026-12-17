@@ -1,0 +1,12 @@
+# Runtime uploaded item photos (keep security guards)
+uploads/*
+!uploads/.htaccess
+!uploads/index.php
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
